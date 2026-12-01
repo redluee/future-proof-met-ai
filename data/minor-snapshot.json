@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T18:08:05.485Z",
-  "contentHash": "4c4686642bece0219e56ba739a6017c7b4f3904c4bf148f5f9b514837e291200",
+  "generatedAt": "2026-12-01T18:08:31.076Z",
+  "contentHash": "c45bc02130896c6cea7507d898d3b3732edd3693dde041e77967791f8707136a",
   "sprints": [
     {
       "sprintNumber": "1",
@@ -1773,7 +1773,7 @@
         {
           "learningOutcome": 5,
           "level": "V",
-          "argumentation": null
+          "argumentation": "Door eigen projecten en onderwerpen op te pakken laat ik zien dat ik zelfstandig aan de slag kan gaan."
         }
       ],
       "teacherAssessments": [
