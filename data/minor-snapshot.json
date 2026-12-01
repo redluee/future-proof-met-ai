@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T16:51:01.504Z",
-  "contentHash": "91a8e5e1e5a0489fc0515bb03a7378988d0626421c4c4a5a8260ea23a4ef6bcd",
+  "generatedAt": "2026-12-01T17:39:06.750Z",
+  "contentHash": "a040ee32da3f081a38135fed7ae508d3423adc24825edeffdd34517c9c52cede",
   "sprints": [
     {
       "sprintNumber": "1",
@@ -1571,45 +1571,80 @@
             1,
             5
           ],
-          "status": "todo",
+          "status": "done",
           "orderIndex": 2,
-          "presentationData": null,
+          "presentationData": {
+            "enabled": true,
+            "layout": "auto",
+            "listStyle": "bullets",
+            "bullets": [
+              "Software is gemaakt voor de gemiddelde gebruiker",
+              "Adaptieve en generatieve UI",
+              "3 niveau's, standaard aanpassingen, AI met templates, AI bouwt helemaal zelf",
+              "Risico: veel verandering",
+              "Weerlegbaarheid en opt out mogelijkheid"
+            ],
+            "websites": [
+              {
+                "title": "Netflix",
+                "url": "https://www.netflix.com"
+              },
+              {
+                "title": "SAP",
+                "url": "https://www.sap.com"
+              }
+            ],
+            "links": [
+              {
+                "title": "Netflix",
+                "url": "https://www.netflix.com"
+              },
+              {
+                "title": "SAP",
+                "url": "https://www.sap.com"
+              }
+            ],
+            "demoUrl": "https://www.netflix.com",
+            "demoTitle": "Netflix",
+            "documents": [],
+            "images": []
+          },
           "acceptanceCriteria": [
             {
               "text": "Er is een hoofdvraag met 2 à 3 deelvragen opgesteld.",
-              "isCompleted": false,
+              "isCompleted": true,
               "indent": 0
             },
             {
               "text": "Er zijn minimaal 3 praktijkvoorbeelden van bedrijven beschreven.",
-              "isCompleted": false,
+              "isCompleted": true,
               "indent": 0
             },
             {
               "text": "De impact op mijn beroep (kansen, risico’s, benodigde vaardigheden) is uitgewerkt.",
-              "isCompleted": false,
+              "isCompleted": true,
               "indent": 0
             },
             {
               "text": "Er is een kort verslag (max. 3 pagina’s) met conclusie en persoonlijke reflectie.",
-              "isCompleted": false,
+              "isCompleted": true,
               "indent": 0
             }
           ],
           "qualityCriteria": [
             {
               "text": "Er zijn minimaal 5 betrouwbare, recente bronnen gebruikt, vermeld volgens APA.",
-              "isCompleted": false,
+              "isCompleted": true,
               "indent": 0
             },
             {
               "text": "De onderzoeksmethoden zijn benoemd en verantwoord.",
-              "isCompleted": false,
+              "isCompleted": true,
               "indent": 0
             },
             {
               "text": "De conclusie beantwoordt de hoofdvraag en volgt logisch uit de bevindingen.",
-              "isCompleted": false,
+              "isCompleted": true,
               "indent": 0
             }
           ],
@@ -1741,7 +1776,7 @@
       "selfEvaluations": [
         {
           "learningOutcome": 1,
-          "level": "-",
+          "level": "V",
           "argumentation": null
         },
         {
