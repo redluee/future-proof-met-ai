@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T18:06:59.796Z",
-  "contentHash": "6d7788e1ab0fe82a7847d40c707851891a3679920d461c363d0b96fb2b67c80b",
+  "generatedAt": "2026-12-01T18:07:09.884Z",
+  "contentHash": "61a76cf5f23d808c040eca02c0c74a4b960505c8b1fb3682061b0ccd69dc1447",
   "sprints": [
     {
       "sprintNumber": "1",
@@ -1763,7 +1763,7 @@
         {
           "learningOutcome": 3,
           "level": "NV",
-          "argumentation": "N.V.T."
+          "argumentation": "Niet aan gewerkt."
         },
         {
           "learningOutcome": 4,
