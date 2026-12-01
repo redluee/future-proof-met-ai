@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T17:39:06.750Z",
-  "contentHash": "a040ee32da3f081a38135fed7ae508d3423adc24825edeffdd34517c9c52cede",
+  "generatedAt": "2026-12-01T17:39:21.322Z",
+  "contentHash": "3b124977b3d98e294c3aa40240425cb56b54d0d7792df91f98dbdf352f1989a2",
   "sprints": [
     {
       "sprintNumber": "1",
@@ -1662,7 +1662,7 @@
             4,
             5
           ],
-          "status": "todo",
+          "status": "done",
           "orderIndex": 3,
           "presentationData": null,
           "acceptanceCriteria": [
@@ -1781,7 +1781,7 @@
         },
         {
           "learningOutcome": 2,
-          "level": "-",
+          "level": "V",
           "argumentation": null
         },
         {
