@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T18:05:23.621Z",
-  "contentHash": "8e8c4e93b843302e4bed2ac7b873737f410c89fc49bfd57b257f214d68cb1702",
+  "generatedAt": "2026-12-01T18:05:38.363Z",
+  "contentHash": "fe12afe353904cccf5c12bc90d5dbae4ef6d1561f5d97343ac55aee4f03bfb3a",
   "sprints": [
     {
       "sprintNumber": "1",
@@ -1753,7 +1753,7 @@
         {
           "learningOutcome": 1,
           "level": "V",
-          "argumentation": "In silicone valley onderzoeken ze dit vollop en het zal mijn werk rondom UI als software ontwikkelaar veranderen naar het maken van bouwblokken in plaats van het maken"
+          "argumentation": "In silicone valley onderzoeken ze dit vollop en het zal mijn werk rondom UI als software ontwikkelaar veranderen naar het maken van bouwblokken in plaats van het maken ontwerpen voor schermen"
         },
         {
           "learningOutcome": 2,
@@ -1781,31 +1781,31 @@
           "learningOutcome": 1,
           "assessment": "-",
           "notes": null,
-          "evaluatedAt": null
+          "evaluatedAt": "2026-12-01"
         },
         {
           "learningOutcome": 2,
           "assessment": "-",
           "notes": null,
-          "evaluatedAt": null
+          "evaluatedAt": "2026-12-01"
         },
         {
           "learningOutcome": 3,
           "assessment": "-",
           "notes": null,
-          "evaluatedAt": null
+          "evaluatedAt": "2026-12-01"
         },
         {
           "learningOutcome": 4,
           "assessment": "-",
           "notes": null,
-          "evaluatedAt": null
+          "evaluatedAt": "2026-12-01"
         },
         {
           "learningOutcome": 5,
           "assessment": "-",
           "notes": null,
-          "evaluatedAt": null
+          "evaluatedAt": "2026-12-01"
         }
       ],
       "reflection": {
