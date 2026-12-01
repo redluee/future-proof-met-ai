@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T17:52:36.691Z",
-  "contentHash": "64f35fea5c99abbd3a174f4fb8bc3e3eee64a5cc931f88207368dadcf7ca978c",
+  "generatedAt": "2026-12-01T18:05:23.621Z",
+  "contentHash": "8e8c4e93b843302e4bed2ac7b873737f410c89fc49bfd57b257f214d68cb1702",
   "sprints": [
     {
       "sprintNumber": "1",
@@ -1483,7 +1483,18 @@
         "whatRetained": "Mijn manier van het verzamelen van kennis in notities. Alle notities van meetings, bevindingen, stappen van het project etcetera.",
         "whatChange": "Meer focussen op de kwaliteit van de regels bij een controle door middel van AI. Meer sturen wat de verwachten output vorm is en toegankelijkheid ervan bepalen."
       },
-      "feedback": []
+      "feedback": [
+        {
+          "date": "2026-11-18",
+          "feedback": "Ga in gesprek met de testers van kwaliteitscheck skill",
+          "action": "Ga ik doen, er is al een meeting voor ingepland"
+        },
+        {
+          "date": "2026-11-18",
+          "feedback": "Niet veel op aan te merken, vet waar je mee bezig bent!",
+          "action": "Bedankt"
+        }
+      ]
     },
     {
       "sprintNumber": "6",
@@ -1582,7 +1593,8 @@
               "Adaptieve en generatieve UI",
               "3 niveau's, standaard aanpassingen, AI met templates, AI bouwt helemaal zelf",
               "Risico: veel verandering",
-              "Weerlegbaarheid en opt out mogelijkheid"
+              "Weerlegbaarheid en opt out mogelijkheid",
+              "Minder UI ontwerpen, maar meer bouwblokken"
             ],
             "websites": [
               {
@@ -1741,7 +1753,7 @@
         {
           "learningOutcome": 1,
           "level": "V",
-          "argumentation": null
+          "argumentation": "In silicone valley onderzoeken ze dit vollop en het zal mijn werk rondom UI als software ontwikkelaar veranderen naar het maken van bouwblokken in plaats van het maken"
         },
         {
           "learningOutcome": 2,
