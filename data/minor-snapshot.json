@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-19T08:00:02.041Z",
-  "contentHash": "7d9cd5f5d26ac32c43c497eee4bf914f647f1b8df9684e48801d83b0981dc017",
+  "generatedAt": "2026-12-01T16:51:01.504Z",
+  "contentHash": "91a8e5e1e5a0489fc0515bb03a7378988d0626421c4c4a5a8260ea23a4ef6bcd",
   "sprints": [
     {
       "sprintNumber": "1",
@@ -1484,6 +1484,326 @@
         "whatChange": "Meer focussen op de kwaliteit van de regels bij een controle door middel van AI. Meer sturen wat de verwachten output vorm is en toegankelijkheid ervan bepalen."
       },
       "feedback": []
+    },
+    {
+      "sprintNumber": "6",
+      "name": "Sprint 6",
+      "startDate": "2026-11-19",
+      "endDate": "2026-12-02",
+      "durationDays": 14,
+      "showAndGrowDate": "2026-12-02",
+      "extendedDays": 0,
+      "extensionReason": null,
+      "status": "active",
+      "stories": [
+        {
+          "storyTypeCode": "US",
+          "storyNumber": "US 1.0",
+          "title": "Claude cowork",
+          "asA": "AI-student",
+          "iWant": "de kernfunctionaliteiten van Claude Cowork uittesten op een afgebakende praktijkcasus",
+          "soThat": "ik kan beoordelen of en hoe deze tool waarde toevoegt aan mijn sprintworkflow",
+          "learningOutcomes": [
+            4,
+            5
+          ],
+          "status": "done",
+          "orderIndex": 1,
+          "presentationData": {
+            "enabled": true,
+            "layout": "auto",
+            "listStyle": "bullets",
+            "bullets": [
+              "Meeting met collega",
+              "Neemt op en leest mee",
+              "Maakt samenvatting en actiepunten",
+              "Vervolgstappen brainstormen"
+            ],
+            "websites": [],
+            "links": [],
+            "documents": [],
+            "images": []
+          },
+          "acceptanceCriteria": [
+            {
+              "text": "Claude Cowork is geconfigureerd en gekoppeld aan een testmap",
+              "isCompleted": true,
+              "indent": 0
+            },
+            {
+              "text": "Minimaal 2 concrete opdrachten (zoals data ordenen en een samenvatting genereren) zijn uitgevoerd",
+              "isCompleted": true,
+              "indent": 0
+            },
+            {
+              "text": "Een korte reflectie (max. 1 A4) met bevindingen en een go/no-go advies voor het project is opgeleverd",
+              "isCompleted": true,
+              "indent": 0
+            }
+          ],
+          "qualityCriteria": [
+            {
+              "text": "Validatie: Output is handmatig gecontroleerd op fouten of hallucinaties.",
+              "isCompleted": true,
+              "indent": 0
+            },
+            {
+              "text": "Triangulatie (Benchmark): Resultaat en snelheid zijn vergeleken met hoe je dit handmatig of met een standaard chat-LLM (zoals gewone Claude/ChatGPT) zou doen.",
+              "isCompleted": true,
+              "indent": 0
+            },
+            {
+              "text": "Randvoorwaarden & Limieten: Niet alleen successen, maar ook vastlopers, context-limieten en foutmarges van de tool zijn objectief vastgelegd",
+              "isCompleted": true,
+              "indent": 0
+            }
+          ],
+          "evidence": []
+        },
+        {
+          "storyTypeCode": "RS",
+          "storyNumber": "RS 2.0",
+          "title": "Tranformable programs",
+          "asA": "software developer",
+          "iWant": "onderzoeken wat transformable programs (software die zich aanpast aan de gebruiker) zijn en hoe ze mijn rol als developer of AI-consultant beïnvloeden",
+          "soThat": "ik weet welke kennis en vaardigheden ik in de toekomst nodig heb",
+          "learningOutcomes": [
+            1,
+            5
+          ],
+          "status": "todo",
+          "orderIndex": 2,
+          "presentationData": null,
+          "acceptanceCriteria": [
+            {
+              "text": "Er is een hoofdvraag met 2 à 3 deelvragen opgesteld.",
+              "isCompleted": false,
+              "indent": 0
+            },
+            {
+              "text": "Er zijn minimaal 3 praktijkvoorbeelden van bedrijven beschreven.",
+              "isCompleted": false,
+              "indent": 0
+            },
+            {
+              "text": "De impact op mijn beroep (kansen, risico’s, benodigde vaardigheden) is uitgewerkt.",
+              "isCompleted": false,
+              "indent": 0
+            },
+            {
+              "text": "Er is een kort verslag (max. 3 pagina’s) met conclusie en persoonlijke reflectie.",
+              "isCompleted": false,
+              "indent": 0
+            }
+          ],
+          "qualityCriteria": [
+            {
+              "text": "Er zijn minimaal 5 betrouwbare, recente bronnen gebruikt, vermeld volgens APA.",
+              "isCompleted": false,
+              "indent": 0
+            },
+            {
+              "text": "De onderzoeksmethoden zijn benoemd en verantwoord.",
+              "isCompleted": false,
+              "indent": 0
+            },
+            {
+              "text": "De conclusie beantwoordt de hoofdvraag en volgt logisch uit de bevindingen.",
+              "isCompleted": false,
+              "indent": 0
+            }
+          ],
+          "evidence": []
+        },
+        {
+          "storyTypeCode": "US",
+          "storyNumber": "US 3.0",
+          "title": "Skill Faqta kwaliteitscontrole doorontwikkeling",
+          "asA": "contentontwikkelaar",
+          "iWant": "dat de skill bevindingen exact, volledig en uitlegbaar rapporteert",
+          "soThat": "ik een leerwerkschrift snel en betrouwbaar kan nalopen voordat het naar Realisatie gaat",
+          "learningOutcomes": [
+            2,
+            4,
+            5
+          ],
+          "status": "todo",
+          "orderIndex": 3,
+          "presentationData": null,
+          "acceptanceCriteria": [
+            {
+              "text": "Eén puntsgewijs overzicht in documentvolgorde, met per bevinding bladzijde, tegel, opdracht en regel-ID.",
+              "isCompleted": false,
+              "indent": 0
+            },
+            {
+              "text": "Bij elke bevinding staat wat er fout is, hoe het moet en waarom.",
+              "isCompleted": false,
+              "indent": 0
+            },
+            {
+              "text": "Alle 4 testers hebben de skill gedraaid op een eigen leerwerkschrift.",
+              "isCompleted": false,
+              "indent": 0
+            },
+            {
+              "text": "De input kan een docx, tekst en google docs link zijn. Output kan puntsgewijs zijn of als comments in de google docs.",
+              "isCompleted": false,
+              "indent": 0
+            }
+          ],
+          "qualityCriteria": [
+            {
+              "text": "Juistheid: minder dan 10% onterechte bevindingen.",
+              "isCompleted": false,
+              "indent": 0
+            },
+            {
+              "text": "Volledigheid: minstens 80% gevonden.",
+              "isCompleted": false,
+              "indent": 0
+            },
+            {
+              "text": "Herleidbaarheid: elke bevinding verwijst naar een regel uit het regelbestand.",
+              "isCompleted": false,
+              "indent": 0
+            },
+            {
+              "text": "Herhaalbaarheid: dezelfde uitkomst bij een tweede run.",
+              "isCompleted": false,
+              "indent": 0
+            },
+            {
+              "text": "Snelheid: de check kost minder dan de huidige 1,5 uur.",
+              "isCompleted": false,
+              "indent": 0
+            }
+          ],
+          "evidence": []
+        },
+        {
+          "storyTypeCode": "LS",
+          "storyNumber": "US 4.0",
+          "title": "Implementatie door skill workflow",
+          "asA": "software ontwikkelaar",
+          "iWant": "eerst met Claude een plan maken en daarna alleen het nodige bouwen, met vaste skills",
+          "soThat": "wijzigingen klein, doordacht en snel te reviewen zijn",
+          "learningOutcomes": [
+            4,
+            5
+          ],
+          "status": "todo",
+          "orderIndex": 4,
+          "presentationData": null,
+          "acceptanceCriteria": [
+            {
+              "text": "De skills zijn geïnstalleerd.",
+              "isCompleted": false,
+              "indent": 0
+            },
+            {
+              "text": "De concisie-regel staat in CLAUDE.md.",
+              "isCompleted": false,
+              "indent": 0
+            },
+            {
+              "text": "Eén taak is volledig via de omschreven flow gegaan",
+              "isCompleted": false,
+              "indent": 0
+            }
+          ],
+          "qualityCriteria": [
+            {
+              "text": "eerst een plan",
+              "isCompleted": false,
+              "indent": 0
+            },
+            {
+              "text": "geen overbodige code",
+              "isCompleted": false,
+              "indent": 0
+            },
+            {
+              "text": "elke wijziging getest",
+              "isCompleted": false,
+              "indent": 0
+            }
+          ],
+          "evidence": [
+            {
+              "type": "document",
+              "title": "Implementatie door skill workflow.md",
+              "url": "/minor/minor_967ac4bb-ec51-4ef2-ba53-e2937267bf56.md"
+            }
+          ]
+        }
+      ],
+      "selfEvaluations": [
+        {
+          "learningOutcome": 1,
+          "level": "-",
+          "argumentation": null
+        },
+        {
+          "learningOutcome": 2,
+          "level": "-",
+          "argumentation": null
+        },
+        {
+          "learningOutcome": 3,
+          "level": "-",
+          "argumentation": null
+        },
+        {
+          "learningOutcome": 4,
+          "level": "V",
+          "argumentation": null
+        },
+        {
+          "learningOutcome": 5,
+          "level": "V",
+          "argumentation": null
+        }
+      ],
+      "teacherAssessments": [
+        {
+          "learningOutcome": 1,
+          "assessment": "-",
+          "notes": null,
+          "evaluatedAt": null
+        },
+        {
+          "learningOutcome": 2,
+          "assessment": "-",
+          "notes": null,
+          "evaluatedAt": null
+        },
+        {
+          "learningOutcome": 3,
+          "assessment": "-",
+          "notes": null,
+          "evaluatedAt": null
+        },
+        {
+          "learningOutcome": 4,
+          "assessment": "-",
+          "notes": null,
+          "evaluatedAt": null
+        },
+        {
+          "learningOutcome": 5,
+          "assessment": "-",
+          "notes": null,
+          "evaluatedAt": null
+        }
+      ],
+      "reflection": {
+        "date": "2026-11-16",
+        "whatLearned": null,
+        "whatRetained": null,
+        "whatChange": null
+      },
+      "feedback": []
     }
   ],
   "peerHelp": [
@@ -1577,6 +1897,11 @@
       "path": "public/minor/minor_8d843efc-3d47-4aa8-969b-8c3d0cb2d665.png",
       "sha256": "c0e017f46216495a45cad52b11dbfa625ca85cdb99bc167a2f12cf3593b8c32f",
       "size": 84671
+    },
+    {
+      "path": "public/minor/minor_967ac4bb-ec51-4ef2-ba53-e2937267bf56.md",
+      "sha256": "f6dedca600929af5c915ae6e7105dc81ecf8857e16f6f3609ddf9bdcbb351a67",
+      "size": 901
     },
     {
       "path": "public/minor/minor_9e1edba3-8fad-415b-a282-f1ef79f3e1c3.png",
