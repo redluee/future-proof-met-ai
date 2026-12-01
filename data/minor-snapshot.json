@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T17:39:21.322Z",
-  "contentHash": "3b124977b3d98e294c3aa40240425cb56b54d0d7792df91f98dbdf352f1989a2",
+  "generatedAt": "2026-12-01T17:52:36.691Z",
+  "contentHash": "64f35fea5c99abbd3a174f4fb8bc3e3eee64a5cc931f88207368dadcf7ca978c",
   "sprints": [
     {
       "sprintNumber": "1",
@@ -1421,7 +1421,7 @@
       "selfEvaluations": [
         {
           "learningOutcome": 1,
-          "level": "-",
+          "level": "NV",
           "argumentation": "nvt"
         },
         {
@@ -1664,111 +1664,75 @@
           ],
           "status": "done",
           "orderIndex": 3,
-          "presentationData": null,
+          "presentationData": {
+            "enabled": true,
+            "layout": "auto",
+            "listStyle": "bullets",
+            "bullets": [
+              "6 tester",
+              "Feedback postief",
+              "Tijdbesparing resultaat",
+              "Input en output veranderd"
+            ],
+            "websites": [],
+            "links": [],
+            "documents": [],
+            "images": []
+          },
           "acceptanceCriteria": [
             {
               "text": "Eén puntsgewijs overzicht in documentvolgorde, met per bevinding bladzijde, tegel, opdracht en regel-ID.",
-              "isCompleted": false,
+              "isCompleted": true,
               "indent": 0
             },
             {
               "text": "Bij elke bevinding staat wat er fout is, hoe het moet en waarom.",
-              "isCompleted": false,
+              "isCompleted": true,
               "indent": 0
             },
             {
               "text": "Alle 4 testers hebben de skill gedraaid op een eigen leerwerkschrift.",
-              "isCompleted": false,
+              "isCompleted": true,
               "indent": 0
             },
             {
               "text": "De input kan een docx, tekst en google docs link zijn. Output kan puntsgewijs zijn of als comments in de google docs.",
-              "isCompleted": false,
+              "isCompleted": true,
               "indent": 0
             }
           ],
           "qualityCriteria": [
             {
               "text": "Juistheid: minder dan 10% onterechte bevindingen.",
-              "isCompleted": false,
+              "isCompleted": true,
               "indent": 0
             },
             {
               "text": "Volledigheid: minstens 80% gevonden.",
-              "isCompleted": false,
+              "isCompleted": true,
               "indent": 0
             },
             {
               "text": "Herleidbaarheid: elke bevinding verwijst naar een regel uit het regelbestand.",
-              "isCompleted": false,
+              "isCompleted": true,
               "indent": 0
             },
             {
               "text": "Herhaalbaarheid: dezelfde uitkomst bij een tweede run.",
-              "isCompleted": false,
+              "isCompleted": true,
               "indent": 0
             },
             {
               "text": "Snelheid: de check kost minder dan de huidige 1,5 uur.",
-              "isCompleted": false,
-              "indent": 0
-            }
-          ],
-          "evidence": []
-        },
-        {
-          "storyTypeCode": "LS",
-          "storyNumber": "US 4.0",
-          "title": "Implementatie door skill workflow",
-          "asA": "software ontwikkelaar",
-          "iWant": "eerst met Claude een plan maken en daarna alleen het nodige bouwen, met vaste skills",
-          "soThat": "wijzigingen klein, doordacht en snel te reviewen zijn",
-          "learningOutcomes": [
-            4,
-            5
-          ],
-          "status": "todo",
-          "orderIndex": 4,
-          "presentationData": null,
-          "acceptanceCriteria": [
-            {
-              "text": "De skills zijn geïnstalleerd.",
-              "isCompleted": false,
-              "indent": 0
-            },
-            {
-              "text": "De concisie-regel staat in CLAUDE.md.",
-              "isCompleted": false,
-              "indent": 0
-            },
-            {
-              "text": "Eén taak is volledig via de omschreven flow gegaan",
-              "isCompleted": false,
-              "indent": 0
-            }
-          ],
-          "qualityCriteria": [
-            {
-              "text": "eerst een plan",
-              "isCompleted": false,
-              "indent": 0
-            },
-            {
-              "text": "geen overbodige code",
-              "isCompleted": false,
-              "indent": 0
-            },
-            {
-              "text": "elke wijziging getest",
-              "isCompleted": false,
+              "isCompleted": true,
               "indent": 0
             }
           ],
           "evidence": [
             {
-              "type": "document",
-              "title": "Implementatie door skill workflow.md",
-              "url": "/minor/minor_967ac4bb-ec51-4ef2-ba53-e2937267bf56.md"
+              "type": "link",
+              "title": "Faqta kwaliteitscheck",
+              "url": "https://claude.ai/customize/skills/id/plugin_013dHZccbYTVEt5VpBKCYGmH"
             }
           ]
         }
@@ -1932,11 +1896,6 @@
       "path": "public/minor/minor_8d843efc-3d47-4aa8-969b-8c3d0cb2d665.png",
       "sha256": "c0e017f46216495a45cad52b11dbfa625ca85cdb99bc167a2f12cf3593b8c32f",
       "size": 84671
-    },
-    {
-      "path": "public/minor/minor_967ac4bb-ec51-4ef2-ba53-e2937267bf56.md",
-      "sha256": "f6dedca600929af5c915ae6e7105dc81ecf8857e16f6f3609ddf9bdcbb351a67",
-      "size": 901
     },
     {
       "path": "public/minor/minor_9e1edba3-8fad-415b-a282-f1ef79f3e1c3.png",
