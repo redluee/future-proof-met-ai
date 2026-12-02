@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T18:08:35.097Z",
-  "contentHash": "c45bc02130896c6cea7507d898d3b3732edd3693dde041e77967791f8707136a",
+  "generatedAt": "2026-12-02T09:42:13.451Z",
+  "contentHash": "132044850da1c9c58363440088dcd71bcc2c847d041230c7f37fcb311af990d9",
   "sprints": [
     {
       "sprintNumber": "1",
@@ -1779,13 +1779,13 @@
       "teacherAssessments": [
         {
           "learningOutcome": 1,
-          "assessment": "-",
+          "assessment": "V",
           "notes": null,
           "evaluatedAt": "2026-12-01"
         },
         {
           "learningOutcome": 2,
-          "assessment": "-",
+          "assessment": "V",
           "notes": null,
           "evaluatedAt": "2026-12-01"
         },
@@ -1797,13 +1797,13 @@
         },
         {
           "learningOutcome": 4,
-          "assessment": "-",
+          "assessment": "V",
           "notes": null,
           "evaluatedAt": "2026-12-01"
         },
         {
           "learningOutcome": 5,
-          "assessment": "-",
+          "assessment": "V",
           "notes": null,
           "evaluatedAt": "2026-12-01"
         }
@@ -1814,7 +1814,18 @@
         "whatRetained": null,
         "whatChange": null
       },
-      "feedback": []
+      "feedback": [
+        {
+          "date": "2026-12-02",
+          "feedback": "Ouderen zitten niet te wachten op verandering, onboarding is belangrijk",
+          "action": "Dat risico zag ik en het klopt inderdaad"
+        },
+        {
+          "date": "2026-12-02",
+          "feedback": "Je lijkt goed te weten waar je het over hebt en er diep in te duiken .",
+          "action": "Bedankt!"
+        }
+      ]
     }
   ],
   "peerHelp": [
@@ -1859,6 +1870,12 @@
       "sprintNumber": "5",
       "description": "AI wordt steeds slimmer en heeft minder sturing nodig want het bezit de best practices van programmeren al. Test bij nieuwe modellen de kwaliteit zonder sturing van agents.md of andere .md bestanden en bepaal opnieuw welke sturing er nodig is.",
       "links": "https://arxiv.org/pdf/2602.11988"
+    },
+    {
+      "date": "2026-12-02",
+      "sprintNumber": "6",
+      "description": "Ik adviseer dual boot linux en windows zodat je je school programma's op windows kan blijven gebruiken maar linux voor het simpel draaien van llm's op linux en genieten van de privacy",
+      "links": null
     }
   ],
   "vacations": [
