@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T09:42:13.451Z",
-  "contentHash": "132044850da1c9c58363440088dcd71bcc2c847d041230c7f37fcb311af990d9",
+  "generatedAt": "2026-12-03T08:00:00.423Z",
+  "contentHash": "177d74a6b4a6b8541908ca434d04dcac7f3828d12f2b6a3fa9cd74cb0e9b8ced",
   "sprints": [
     {
       "sprintNumber": "1",
@@ -1505,7 +1505,7 @@
       "showAndGrowDate": "2026-12-02",
       "extendedDays": 0,
       "extensionReason": null,
-      "status": "active",
+      "status": "completed",
       "stories": [
         {
           "storyTypeCode": "US",
