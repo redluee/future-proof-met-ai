@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T13:22:51.798Z",
-  "contentHash": "88f2b01ee2605c08794208bc0d4b3d1f98a4f0d2ba0013f2813d542ef75f54fd",
+  "generatedAt": "2026-12-11T13:53:29.859Z",
+  "contentHash": "3040154742cde7b766417b2806e973b3b50113f1ad62d61cf9a2decbe4b31a70",
   "sprints": [
     {
       "sprintNumber": "1",
@@ -1660,7 +1660,13 @@
               "indent": 0
             }
           ],
-          "evidence": []
+          "evidence": [
+            {
+              "type": "document",
+              "title": "Onderzoek_ Generative en Adaptive UI.pdf",
+              "url": "/minor/minor_9535f93e-877c-40a0-a6d2-281b6dbc1ff3.pdf"
+            }
+          ]
         },
         {
           "storyTypeCode": "US",
@@ -1810,9 +1816,9 @@
       ],
       "reflection": {
         "date": "2026-11-16",
-        "whatLearned": null,
-        "whatRetained": null,
-        "whatChange": null
+        "whatLearned": "Dat er veel haken en ogen zitten aan transformable programs, want voor gebruikers is het niet fijn als je interface veranderd.\n",
+        "whatRetained": "Claude cowork blijf ik gebruiken zodat ik niet telkens dezelfde context hoef te blijven meegeven",
+        "whatChange": "Minder aparte chats maken met eigen context (wat ik deed omdat mijn centrale geheugen uit stond want ik wilde niet dat elke chat alle context heeft) maar meer verschillende claude cowork projecten."
       },
       "feedback": [
         {
@@ -1895,7 +1901,13 @@
               "indent": 0
             }
           ],
-          "evidence": []
+          "evidence": [
+            {
+              "type": "document",
+              "title": "Research story_ de forward deployed engineer.pdf",
+              "url": "/minor/minor_8ee4e1ad-ed27-4479-8edd-a98147589140.pdf"
+            }
+          ]
         },
         {
           "storyTypeCode": "US",
@@ -1914,43 +1926,54 @@
           "acceptanceCriteria": [
             {
               "text": "De skill controleert op de schrijfafspraken 2026-2027",
-              "isCompleted": false,
+              "isCompleted": true,
               "indent": 0
             },
             {
               "text": "De skill herkent zelf het input type (google docs link, pdf, text) en past zijn aanpak daarop aan",
-              "isCompleted": false,
+              "isCompleted": true,
               "indent": 0
             },
             {
               "text": "De skill doet een inhoudelijke controle en een controle op basis van schrijfregels",
-              "isCompleted": false,
+              "isCompleted": true,
               "indent": 0
             },
             {
               "text": "De skill instrueert het aansturen van een controle door middel van code en formuleerd de bevindingen duidelijk naar de gebruiker",
-              "isCompleted": false,
+              "isCompleted": true,
               "indent": 0
             }
           ],
           "qualityCriteria": [
             {
               "text": "Getest in een aparte ontwikkelversie voordat het in de echte skill komt",
-              "isCompleted": false,
+              "isCompleted": true,
               "indent": 0
             },
             {
               "text": "Getest op 6 echte documenten, en de uitkomsten zijn vergeleken met een handmatige controle",
-              "isCompleted": false,
+              "isCompleted": true,
               "indent": 0
             },
             {
               "text": "Regels staan in een vast regelbestand met eigen codes, zodat ze los van de prompt te onderhouden zijn",
-              "isCompleted": false,
+              "isCompleted": true,
               "indent": 0
             }
           ],
-          "evidence": []
+          "evidence": [
+            {
+              "type": "link",
+              "title": "kwaliteitscheck skill",
+              "url": "https://faqta-regels.stevenheijn.nl/kwaliteitscheck"
+            },
+            {
+              "type": "link",
+              "title": "schrijfregels",
+              "url": "https://faqta-regels.stevenheijn.nl/"
+            }
+          ]
         },
         {
           "storyTypeCode": "LS",
@@ -2184,6 +2207,16 @@
       "path": "public/minor/minor_8d843efc-3d47-4aa8-969b-8c3d0cb2d665.png",
       "sha256": "c0e017f46216495a45cad52b11dbfa625ca85cdb99bc167a2f12cf3593b8c32f",
       "size": 84671
+    },
+    {
+      "path": "public/minor/minor_8ee4e1ad-ed27-4479-8edd-a98147589140.pdf",
+      "sha256": "9889ab7e628387321e7f6d7221889d67cada84de830e837300f5192f672bb497",
+      "size": 101567
+    },
+    {
+      "path": "public/minor/minor_9535f93e-877c-40a0-a6d2-281b6dbc1ff3.pdf",
+      "sha256": "307e4b870cbbb1cd5581df962e3a73e726d2c5012c9477b3bab33b46095304e1",
+      "size": 119560
     },
     {
       "path": "public/minor/minor_9e1edba3-8fad-415b-a282-f1ef79f3e1c3.png",
