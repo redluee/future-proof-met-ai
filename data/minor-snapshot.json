@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T13:53:29.859Z",
-  "contentHash": "3040154742cde7b766417b2806e973b3b50113f1ad62d61cf9a2decbe4b31a70",
+  "generatedAt": "2026-12-11T13:54:31.900Z",
+  "contentHash": "9ac77ac75ca93796980149c00030b7b388670fca6a6027a0ea348de697a4cc91",
   "sprints": [
     {
       "sprintNumber": "1",
@@ -2041,7 +2041,7 @@
         {
           "learningOutcome": 1,
           "level": "V",
-          "argumentation": null
+          "argumentation": "Het onderzoek naar forward deploy engineer klinkt erg interessant en lijkt op waar ik nu met mijn werk en toekomstige stage mee aan de slag ga."
         },
         {
           "learningOutcome": 2,
@@ -2050,7 +2050,7 @@
         },
         {
           "learningOutcome": 3,
-          "level": "-",
+          "level": "NV",
           "argumentation": null
         },
         {
@@ -2069,31 +2069,31 @@
           "learningOutcome": 1,
           "assessment": "-",
           "notes": null,
-          "evaluatedAt": null
+          "evaluatedAt": "2026-12-11"
         },
         {
           "learningOutcome": 2,
           "assessment": "-",
           "notes": null,
-          "evaluatedAt": null
+          "evaluatedAt": "2026-12-11"
         },
         {
           "learningOutcome": 3,
           "assessment": "-",
           "notes": null,
-          "evaluatedAt": null
+          "evaluatedAt": "2026-12-11"
         },
         {
           "learningOutcome": 4,
           "assessment": "-",
           "notes": null,
-          "evaluatedAt": null
+          "evaluatedAt": "2026-12-11"
         },
         {
           "learningOutcome": 5,
           "assessment": "-",
           "notes": null,
-          "evaluatedAt": null
+          "evaluatedAt": "2026-12-11"
         }
       ],
       "reflection": {
