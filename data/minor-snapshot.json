@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T08:00:00.423Z",
-  "contentHash": "177d74a6b4a6b8541908ca434d04dcac7f3828d12f2b6a3fa9cd74cb0e9b8ced",
+  "generatedAt": "2026-12-11T12:36:09.046Z",
+  "contentHash": "a1bdf6a6c41f171554b11ad3cbf42a27b1b215a3a8450c7dc691a9248299a9e6",
   "sprints": [
     {
       "sprintNumber": "1",
@@ -1826,6 +1826,213 @@
           "action": "Bedankt!"
         }
       ]
+    },
+    {
+      "sprintNumber": "7",
+      "name": "Sprint 7",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-16",
+      "durationDays": 14,
+      "showAndGrowDate": "2026-12-16",
+      "extendedDays": 0,
+      "extensionReason": null,
+      "status": "active",
+      "stories": [
+        {
+          "storyTypeCode": "RS",
+          "storyNumber": "US 1.0",
+          "title": "Forward deploy engineer",
+          "asA": "Afstudeer student",
+          "iWant": "Weten welke mogelijke banen interessant zijn voor mij",
+          "soThat": null,
+          "learningOutcomes": [
+            1
+          ],
+          "status": "todo",
+          "orderIndex": 1,
+          "presentationData": null,
+          "acceptanceCriteria": [],
+          "qualityCriteria": [
+            {
+              "text": "Definition of Done gehaald",
+              "isCompleted": false,
+              "indent": 0
+            },
+            {
+              "text": "Getest volgens acceptatiecriteria",
+              "isCompleted": false,
+              "indent": 0
+            },
+            {
+              "text": "Code en documentatie gedocumenteerd met bewijslast",
+              "isCompleted": false,
+              "indent": 0
+            }
+          ],
+          "evidence": []
+        },
+        {
+          "storyTypeCode": "US",
+          "storyNumber": "US 2.0",
+          "title": "Kwaliteitscheck skill uitbreiden",
+          "asA": null,
+          "iWant": null,
+          "soThat": null,
+          "learningOutcomes": [
+            2,
+            5
+          ],
+          "status": "in_progress",
+          "orderIndex": 2,
+          "presentationData": null,
+          "acceptanceCriteria": [],
+          "qualityCriteria": [
+            {
+              "text": "Definition of Done gehaald",
+              "isCompleted": false,
+              "indent": 0
+            },
+            {
+              "text": "Getest volgens acceptatiecriteria",
+              "isCompleted": false,
+              "indent": 0
+            },
+            {
+              "text": "Code en documentatie gedocumenteerd met bewijslast",
+              "isCompleted": false,
+              "indent": 0
+            }
+          ],
+          "evidence": []
+        },
+        {
+          "storyTypeCode": "LS",
+          "storyNumber": "LS 3.0",
+          "title": "Claude design",
+          "asA": "student",
+          "iWant": "leren hoe ik met Claude Design interactieve app-prototypes maak,",
+          "soThat": "ik ideeën voor S-Base snel zichtbaar en testbaar kan maken zonder te programmeren",
+          "learningOutcomes": [
+            4,
+            5
+          ],
+          "status": "done",
+          "orderIndex": 3,
+          "presentationData": null,
+          "acceptanceCriteria": [
+            {
+              "text": "Twee prototypes gemaakt in Claude Design (Finance module en Movie module)",
+              "isCompleted": true,
+              "indent": 0
+            },
+            {
+              "text": "Elk prototype heeft minstens 5 gekoppelde telefoonschermen en 1 desktopscherm",
+              "isCompleted": true,
+              "indent": 0
+            },
+            {
+              "text": "Knoppen en navigatie werken (klikbaar prototype)",
+              "isCompleted": true,
+              "indent": 0
+            }
+          ],
+          "qualityCriteria": [
+            {
+              "text": "Prompts zijn stap voor stap opgebouwd: eerst structuur, dan schermen, dan interactie. Belangrijke prompts zijn bewaard.",
+              "isCompleted": true,
+              "indent": 0
+            },
+            {
+              "text": "Kleur, lettertype en componenten zijn hetzelfde op alle schermen",
+              "isCompleted": true,
+              "indent": 0
+            },
+            {
+              "text": "Er is kritisch gekeken naar de AI-output: wat is handmatig aangepast of opnieuw gevraagd, en waarom",
+              "isCompleted": true,
+              "indent": 0
+            }
+          ],
+          "evidence": [
+            {
+              "type": "document",
+              "title": "Desktop.png",
+              "url": "/minor/minor_ce60a907-c602-4d72-a6da-5417e1312891.png"
+            },
+            {
+              "type": "document",
+              "title": "Accounts.png",
+              "url": "/minor/minor_6be3b734-8eaf-4bc1-907e-03303f776171.png"
+            }
+          ]
+        }
+      ],
+      "selfEvaluations": [
+        {
+          "learningOutcome": 1,
+          "level": "-",
+          "argumentation": null
+        },
+        {
+          "learningOutcome": 2,
+          "level": "-",
+          "argumentation": null
+        },
+        {
+          "learningOutcome": 3,
+          "level": "-",
+          "argumentation": null
+        },
+        {
+          "learningOutcome": 4,
+          "level": "V",
+          "argumentation": null
+        },
+        {
+          "learningOutcome": 5,
+          "level": "V",
+          "argumentation": null
+        }
+      ],
+      "teacherAssessments": [
+        {
+          "learningOutcome": 1,
+          "assessment": "-",
+          "notes": null,
+          "evaluatedAt": null
+        },
+        {
+          "learningOutcome": 2,
+          "assessment": "-",
+          "notes": null,
+          "evaluatedAt": null
+        },
+        {
+          "learningOutcome": 3,
+          "assessment": "-",
+          "notes": null,
+          "evaluatedAt": null
+        },
+        {
+          "learningOutcome": 4,
+          "assessment": "-",
+          "notes": null,
+          "evaluatedAt": null
+        },
+        {
+          "learningOutcome": 5,
+          "assessment": "-",
+          "notes": null,
+          "evaluatedAt": null
+        }
+      ],
+      "reflection": {
+        "date": "2026-12-02",
+        "whatLearned": null,
+        "whatRetained": null,
+        "whatChange": null
+      },
+      "feedback": []
     }
   ],
   "peerHelp": [
@@ -1912,6 +2119,11 @@
       "size": 51307
     },
     {
+      "path": "public/minor/minor_6be3b734-8eaf-4bc1-907e-03303f776171.png",
+      "sha256": "bd7f69c7016df403ad8a9deebbed025a0958da233767af7e5ecb18c02ead0e10",
+      "size": 217047
+    },
+    {
       "path": "public/minor/minor_6c187b84-0b98-4801-9594-26e5af29e750.pdf",
       "sha256": "985a6441aa8d1f136d1368bd8ffcc76b34dc0d6164bad99e840088e24a3ec609",
       "size": 920140
@@ -1940,6 +2152,11 @@
       "path": "public/minor/minor_c92691b1-3b8a-4613-8bde-a83fb5889cfa.jpg",
       "sha256": "be84cbb88547137e5afa51d011390f9f2fef1ff915e58634ab0928e6b212a5a9",
       "size": 354807
+    },
+    {
+      "path": "public/minor/minor_ce60a907-c602-4d72-a6da-5417e1312891.png",
+      "sha256": "177706cf2a1370056978c1dd4dcb585cea59925d97b5abf01f4fc62847a3c9d1",
+      "size": 392768
     },
     {
       "path": "public/minor/minor_e30bb9b5-8d5d-4fef-b7d5-18bafe9f6c1e.jpeg",
