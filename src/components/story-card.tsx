@@ -1,26 +1,6 @@
-import { getDomainFromUrl, isImageUrl } from "@/lib/minor-constants";
+import { collectStoryEvidence, type StoryEvidence } from "@/lib/evidence";
 import type { SnapshotCriterion, SnapshotStory } from "@/types/snapshot";
 import { StatusBadge, TypeBadge } from "./badges";
-
-interface EvidenceItem {
-  title: string;
-  url: string;
-  kind: string;
-}
-
-function collectEvidence(story: SnapshotStory): EvidenceItem[] {
-  const items: EvidenceItem[] = story.evidence.map((e) => ({ title: e.title, url: e.url, kind: e.type }));
-  const p = story.presentationData;
-  if (p) {
-    if (p.demoUrl) items.push({ title: p.demoTitle || "Demo", url: p.demoUrl, kind: "app" });
-    for (const l of [...(p.links ?? []), ...(p.websites ?? [])]) {
-      items.push({ title: l.title || l.name || getDomainFromUrl(l.url), url: l.url, kind: "link" });
-    }
-    for (const d of p.documents ?? []) items.push({ title: d.title, url: d.url, kind: "document" });
-  }
-  const seen = new Set<string>();
-  return items.filter((i) => (seen.has(i.url) ? false : (seen.add(i.url), true)));
-}
 
 function CriteriaList({ title, items }: { title: string; items: SnapshotCriterion[] }) {
   if (items.length === 0) return null;
@@ -50,13 +30,72 @@ function CriteriaList({ title, items }: { title: string; items: SnapshotCriterio
   );
 }
 
+function EvidenceSection({ evidence, storyTitle }: { evidence: StoryEvidence; storyTitle: string }) {
+  const { links, images } = evidence;
+  if (links.length === 0 && images.length === 0) {
+    return <p className="mt-4 text-xs text-zinc-500">Geen bewijsmateriaal toegevoegd</p>;
+  }
+  return (
+    <section aria-label={`Bewijsmateriaal bij ${storyTitle}`} className="mt-4">
+      <h5 className="font-mono text-xs uppercase tracking-wider text-zinc-400">
+        Bewijsmateriaal <span className="text-zinc-500">({links.length + images.length})</span>
+      </h5>
+      {images.length > 0 && (
+        <ul className="mt-2 grid grid-cols-2 gap-3 sm:grid-cols-3">
+          {images.map((img) => (
+            <li key={img.url}>
+              <a
+                href={img.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block overflow-hidden rounded-lg border border-white/10 transition-colors hover:border-brand"
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={img.url}
+                  alt={img.caption || storyTitle}
+                  loading="lazy"
+                  className="aspect-video w-full object-cover"
+                />
+              </a>
+              {img.caption && <p className="mt-1 text-xs text-zinc-400">{img.caption}</p>}
+            </li>
+          ))}
+        </ul>
+      )}
+      {links.length > 0 && (
+        <ul className="mt-2 divide-y divide-white/10">
+          {links.map((e) => (
+            <li key={e.url}>
+              <a
+                href={e.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group/link flex min-h-11 items-center gap-3 py-2 text-sm"
+              >
+                <span className="inline-flex min-h-6 w-20 shrink-0 items-center justify-center rounded-full bg-white/5 font-mono text-[11px] text-zinc-300">
+                  {e.label}
+                </span>
+                <span className="min-w-0 flex-1">
+                  <span className="block break-words text-brand underline-offset-4 group-hover/link:underline">
+                    {e.title}
+                  </span>
+                  <span className="block truncate text-xs text-zinc-500">{e.source}</span>
+                </span>
+                <span aria-hidden className="text-zinc-500 group-hover/link:text-brand">
+                  ↗
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      )}
+    </section>
+  );
+}
+
 export function StoryCard({ story }: { story: SnapshotStory }) {
-  const evidence = collectEvidence(story);
-  const images = [
-    ...(story.presentationData?.images ?? []),
-    ...evidence.filter((e) => isImageUrl(e.url)).map((e) => ({ url: e.url, caption: e.title })),
-  ].filter((img, i, all) => all.findIndex((x) => x.url === img.url) === i);
-  const links = evidence.filter((e) => !isImageUrl(e.url));
+  const evidence = collectStoryEvidence(story);
 
   return (
     <article className="rounded-2xl border border-white/10 bg-zinc-900/60 p-4 sm:p-5">
@@ -93,52 +132,11 @@ export function StoryCard({ story }: { story: SnapshotStory }) {
         <p className="mt-2 text-sm text-zinc-400">{story.presentationData.summary}</p>
       )}
 
+      <EvidenceSection evidence={evidence} storyTitle={story.title} />
+
       <div className="mt-4">
         <CriteriaList title="Acceptatiecriteria" items={story.acceptanceCriteria} />
         <CriteriaList title="Kwaliteitscriteria" items={story.qualityCriteria} />
-        {(links.length > 0 || images.length > 0) && (
-          <details className="group border-t border-white/10 py-3" open={false}>
-            <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-3 text-sm text-zinc-200">
-              <span>Bewijsmateriaal</span>
-              <span className="font-mono text-xs text-zinc-400">{links.length + images.length}</span>
-            </summary>
-            {links.length > 0 && (
-              <ul className="mt-2 space-y-1">
-                {links.map((e) => (
-                  <li key={e.url}>
-                    <a
-                      href={e.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="flex min-h-11 items-center gap-2 text-sm text-brand underline-offset-4 hover:underline"
-                    >
-                      <span className="font-mono text-xs text-zinc-400">{e.kind}</span>
-                      <span className="break-words">{e.title}</span>
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            )}
-            {images.length > 0 && (
-              <ul className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
-                {images.map((img) => (
-                  <li key={img.url}>
-                    <a href={img.url} target="_blank" rel="noopener noreferrer" className="block">
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img
-                        src={img.url}
-                        alt={img.caption || story.title}
-                        loading="lazy"
-                        className="aspect-video w-full rounded-lg object-cover"
-                      />
-                    </a>
-                    {img.caption && <p className="mt-1 text-xs text-zinc-400">{img.caption}</p>}
-                  </li>
-                ))}
-              </ul>
-            )}
-          </details>
-        )}
       </div>
     </article>
   );
