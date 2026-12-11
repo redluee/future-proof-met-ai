@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T12:39:36.400Z",
-  "contentHash": "dcb50bba52c6a85131dd500eaf7ce25a2d84022f6fad3571e7d15dc7ab0d05b7",
+  "generatedAt": "2026-12-11T13:22:51.798Z",
+  "contentHash": "88f2b01ee2605c08794208bc0d4b3d1f98a4f0d2ba0013f2813d542ef75f54fd",
   "sprints": [
     {
       "sprintNumber": "1",
@@ -1842,30 +1842,56 @@
           "storyTypeCode": "RS",
           "storyNumber": "US 1.0",
           "title": "Forward deploy engineer",
-          "asA": "Afstudeer student",
-          "iWant": "Weten welke mogelijke banen interessant zijn voor mij",
-          "soThat": null,
+          "asA": "software developer",
+          "iWant": "onderzoeken wat een forward deployed engineer (FDE) doet en waarom deze rol opkomt door AI",
+          "soThat": "ik kan bepalen of deze rol bij mij past en begrijp hoe mijn werkveld verandert",
           "learningOutcomes": [
             1
           ],
-          "status": "todo",
+          "status": "done",
           "orderIndex": 1,
           "presentationData": null,
-          "acceptanceCriteria": [],
+          "acceptanceCriteria": [
+            {
+              "text": "Verslag van maximaal 2 A4",
+              "isCompleted": true,
+              "indent": 0
+            },
+            {
+              "text": "Beschrijving van de rol: taken, plek tussen klant en product, en verschil met software developer en solutions engineer",
+              "isCompleted": true,
+              "indent": 0
+            },
+            {
+              "text": "Analyse waarom de rol nu opkomt, met de koppeling aan AI-adoptie bij bedrijven",
+              "isCompleted": true,
+              "indent": 0
+            },
+            {
+              "text": "Vergelijking van mijn huidige vaardigheden met wat een FDE nodig heeft (gap-analyse)",
+              "isCompleted": true,
+              "indent": 0
+            }
+          ],
           "qualityCriteria": [
             {
-              "text": "Definition of Done gehaald",
-              "isCompleted": false,
+              "text": "Triangulatie: minstens 3 soorten bronnen, zoals vacatures (minstens 5), artikelen of blogs van bedrijven die FDE's inzetten, en een gesprek met of LinkedIn-profiel van een FDE",
+              "isCompleted": true,
               "indent": 0
             },
             {
-              "text": "Getest volgens acceptatiecriteria",
-              "isCompleted": false,
+              "text": "Bronvermelding in APA",
+              "isCompleted": true,
               "indent": 0
             },
             {
-              "text": "Code en documentatie gedocumenteerd met bewijslast",
-              "isCompleted": false,
+              "text": "Claims worden onderbouwd met bronnen en niet alleen met AI-output. Waar AI is gebruikt, is dat vermeld en gecontroleerd.",
+              "isCompleted": true,
+              "indent": 0
+            },
+            {
+              "text": "Kritische blik: hype en echte vraag naar de rol worden van elkaar onderscheiden, en ook nadelen van de rol worden benoemd",
+              "isCompleted": true,
               "indent": 0
             }
           ],
@@ -1875,9 +1901,9 @@
           "storyTypeCode": "US",
           "storyNumber": "US 2.0",
           "title": "Kwaliteitscheck skill uitbreiden",
-          "asA": null,
-          "iWant": null,
-          "soThat": null,
+          "asA": "content developer bij Faqta",
+          "iWant": "dat de kwaliteitscheck-skill themavoorbereidingen betrouwbaarder controleert volgens de schrijfafspraken",
+          "soThat": "content developers minder fouten handmatig hoeven te zoeken en teksten sneller door de eindredactie gaan.",
           "learningOutcomes": [
             2,
             5
@@ -1885,20 +1911,41 @@
           "status": "done",
           "orderIndex": 2,
           "presentationData": null,
-          "acceptanceCriteria": [],
+          "acceptanceCriteria": [
+            {
+              "text": "De skill controleert op de schrijfafspraken 2026-2027",
+              "isCompleted": false,
+              "indent": 0
+            },
+            {
+              "text": "De skill herkent zelf het input type (google docs link, pdf, text) en past zijn aanpak daarop aan",
+              "isCompleted": false,
+              "indent": 0
+            },
+            {
+              "text": "De skill doet een inhoudelijke controle en een controle op basis van schrijfregels",
+              "isCompleted": false,
+              "indent": 0
+            },
+            {
+              "text": "De skill instrueert het aansturen van een controle door middel van code en formuleerd de bevindingen duidelijk naar de gebruiker",
+              "isCompleted": false,
+              "indent": 0
+            }
+          ],
           "qualityCriteria": [
             {
-              "text": "Definition of Done gehaald",
+              "text": "Getest in een aparte ontwikkelversie voordat het in de echte skill komt",
               "isCompleted": false,
               "indent": 0
             },
             {
-              "text": "Getest volgens acceptatiecriteria",
+              "text": "Getest op 6 echte documenten, en de uitkomsten zijn vergeleken met een handmatige controle",
               "isCompleted": false,
               "indent": 0
             },
             {
-              "text": "Code en documentatie gedocumenteerd met bewijslast",
+              "text": "Regels staan in een vast regelbestand met eigen codes, zodat ze los van de prompt te onderhouden zijn",
               "isCompleted": false,
               "indent": 0
             }
@@ -1970,7 +2017,7 @@
       "selfEvaluations": [
         {
           "learningOutcome": 1,
-          "level": "-",
+          "level": "V",
           "argumentation": null
         },
         {
